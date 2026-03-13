@@ -1,0 +1,9 @@
+{
+  "name": "dast-lab-app",
+  "version": "1.0.0",
+  "description": "Intentionally vulnerable full-stack application for DAST testing in an isolated lab.",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  }
+}
