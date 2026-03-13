@@ -114,6 +114,7 @@ function pageTemplate(title, body, user) {
     <head>
       <meta charset="UTF-8" />
       <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <meta name="insight-app-sec-validation" content="6283b37e-0894-447d-8598-7dfa7145306b" />
       <title>${escapeHtml(title)}</title>
       <link rel="stylesheet" href="/public/styles.css" />
     </head>
